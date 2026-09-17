@@ -6,7 +6,19 @@ https://docs.cognee.ai/
 [1] V. Markovic, L. Obradovic, L. Hajdu, J. Pavlovic. Optimizing the Interface Between Knowledge Graphs
 and LLMs for Complex Reasoning. arXiv:2505.24478 (2025). https://arxiv.org/abs/2505.24478
 
-- ZEP 
+- ZEP - ARXIV -- https://arxiv.org/abs/2501.13956
+- ZEP -- Zep: A Temporal Knowledge Graph Architecture for Agent Memory
+- ORIGINAL AUTHORS as below 
+[Preston Rasmussen](https://arxiv.org/search/cs?searchtype=author&query=Rasmussen,+P), 
+[Pavlo Paliychuk](https://arxiv.org/search/cs?searchtype=author&query=Paliychuk,+P), 
+[Travis Beauvais](https://arxiv.org/search/cs?searchtype=author&query=Beauvais,+T), 
+[Jack Ryan](https://arxiv.org/search/cs?searchtype=author&query=Ryan,+J), 
+[Daniel Chalef](https://arxiv.org/search/cs?searchtype=author&query=Chalef,+D)
+
+- We introduce Zep, a novel memory layer service for AI agents that outperforms the current state-of-the-art system, MemGPT, in the Deep Memory Retrieval (DMR) benchmark.   
+ Additionally, Zep excels in more comprehensive and challenging evaluations than DMR that better reflect real-world enterprise use cases.     
+While existing retrieval-augmented generation (RAG) frameworks for large language model (LLM)-based agents are limited to static document retrieval, enterprise applications demand dynamic knowledge integration from diverse sources including ongoing conversations and business data. Zep addresses this fundamental limitation through its core component Graphiti -- a temporally-aware knowledge graph engine that dynamically synthesizes both unstructured conversational data and structured business data while maintaining historical relationships. In the DMR
+
 
 -  Y. Hu, Y. Wang, J. McAuley. Evaluating Memory in LLM Agents via Incremental Multi-Turn Interactions
 (MemoryAgentBench). arXiv:2507.05257 (2025). https://arxiv.org/abs/2507.05257
